@@ -29,37 +29,40 @@ Receptionist: A person responsible for scheduling appointments, answering phone 
 
 Client: A person who is the owner of a pet and needs to be able to access information about their pet's health, view appointment schedules, and receive reminders about appointments and preventive care.
 
-#Functional Requirements
+# Functional Requirements
 
-###User Management
-As a developer, I want to be able to add a new user by providing the necessary information such as email, password, and name, so that the user can access the system's features.
-As a developer, I want to be able to update an existing user's information by providing the user's ID and updated information, so that the user's information is accurate and up-to-date.
-As a developer, I want to be able to retrieve a list of all users in the system, so that I can view and manage them.
-As a developer, I want to be able to retrieve a single user's information by providing their ID, so that I can view and manage the user's details.
-As a developer, I want to be able to login a user by providing their email and password, so that they can access the system's features.
-As a developer, I want to be able to logout a user, so that they can no longer access the system's features.
-As a developer, I want to be able to request a password reset for a user by providing their email, so that they can regain access to their account.
-As a developer, I want to be able to reset a user's password by providing their email, so that they can regain access to their account.
+### User Management
+The admin should be able to add a new user by providing the necessary information such as email, password, and name, so that the user can access the system's features.
+The admin should be able to retrieve a single user by ad or a list of all users to view and manage information
+The user should be able to register and log in and logout a user by providing their email and password, so that they can access the system's features.
+The user should be able to request a password reset for a user by providing their email so that they can regain access to their account.
 
-Device Management
-As a developer, I want to be able to add a new weather station device to the system by providing its unique identification number and location information, so that I can easily manage the device through the API.
-As a developer, I want to be able to retrieve a single weather station device by its unique identification number, so that I can view its current configuration and status.
-As a developer, I want to be able to retrieve a list of all weather station devices in the system, so that I can view their current configurations and statuses.
-As a developer, I want to be able to update the information of an existing weather station device by providing its unique identification number, so that I can easily manage the device's configuration and status.
-As a developer, I want to be able to disable a weather station device by providing its unique identification number, so that I can stop the device from sending data.
-As a developer, I want to be able to enable a disabled weather station device by providing its unique identification number, so that I can start the device sending data again.
-As a developer, I want to be able to delete a device by providing its ID, so that I can remove it from the system.
-As a developer, I want to be able to configure the settings of an existing weather station device by providing its unique identification number, so that I can easily manage the device's measurement settings.
-As a developer, I want to be able to update the configuration settings of an existing weather station device by providing its unique identification number, so that I can easily manage the device's measurement settings.
-
-Data Management
+### Data Management
 As a developer, I want to be able to retrieve the status of an existing weather station device by providing its unique identification number, so that I can view the device's status.
 As a developer, I want to be able to retrieve a list of all weather station devices' current measurements in the system, so that I can view their current weather conditions.
 As a developer, I want to be able to retrieve a weather station device's current measurement data by providing its unique identification number, so that I can view the device's current weather conditions.
 As a developer, I want to be able to retrieve a list of all weather station devices' current measurements in the system, so that I can view their current weather conditions.
 As a developer, I want to be able to retrieve a single weather station device's measurement history data by providing its unique identification number, so that I can view the device's past weather conditions.
 
-#Non-Functional Requirements:
+### Features
+#### Doctors
+The doctors will be able to create, read, update, and delete owners' information
+The doctors will be able to create, read, update, and delete pets' information
+The doctors will be able to create, read, update, and delete vaccines information
+The doctors will be able to create, read, update, and delete visits information
+The doctors will be able to add, see, update, and delete owners' and pets' profile picture
+The doctors will be able to create, read, update, and delete relevant documents regarding pets or any of their visits
+The doctors will be able to create reports regarding pets' conditions, vaccine history, or specific visits.
+
+#### Owners
+Owners will be able to read their information by logging in to their account
+Owners will be able to read their pets' information by logging in to their account
+Owners will be able to read their pets' vaccination history by logging in to their account
+Owners will be able to read and print their pets' reports by logging in to their account
+Owners will be able to read their pets' visit history by logging in to their account
+Owners will be able to read their pets' pets' diagnostics and treatment history by logging in to their account
+
+# Non-Functional Requirements:
 The API should be secure and protect against common web attacks
 The API should have a response time of less than 500ms
 The API should support JSON requests and responses
