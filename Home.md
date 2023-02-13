@@ -40,21 +40,21 @@ Client: A person who is the owner of a pet and needs to be able to access inform
 ### Features
 
 #### Doctors
-* The doctors will be able to create, read, update, and delete owners' information
-* The doctors will be able to create, read, update, and delete pets' information
-* The doctors will be able to create, read, update, and delete vaccines information
-* The doctors will be able to create, read, update, and delete visits information
-* The doctors will be able to add, see, update, and delete owners' and pets' profile picture
-* The doctors will be able to create, read, update, and delete relevant documents regarding pets or any of their visits
-* The doctors will be able to create reports regarding pets' conditions, vaccine history, or specific visits.
+* `Doctors` will be able to create, read, update, and delete owners' information
+* `Doctors` will be able to create, read, update, and delete pets' information
+* `Doctors` will be able to create, read, update, and delete vaccines information
+* `Doctors` will be able to create, read, update, and delete visits information
+* `Doctors` will be able to add, see, update, and delete owners' and pets' profile picture
+* `Doctors` will be able to create, read, update, and delete relevant documents regarding pets or any of their visits
+* `Doctors` will be able to create reports regarding pets' conditions, vaccine history, or specific visits.
 
 #### Owners
-* Owners will be able to read their information by logging in to their account
-* Owners will be able to read their pets' information by logging in to their account
-* Owners will be able to read their pets' vaccination history by logging in to their account
-* Owners will be able to read and print their pets' reports by logging in to their account
-* Owners will be able to read their pets' visit history by logging in to their account
-* Owners will be able to read their pets' pets' diagnostics and treatment history by logging in to their account
+* `Owners` will be able to read their information by logging in to their account
+* `Owners` will be able to read their pets' information by logging in to their account
+* `Owners` will be able to read their pets' vaccination history by logging in to their account
+* `Owners` will be able to read and print their pets' reports by logging in to their account
+* `Owners` will be able to read their pets' visit history by logging in to their account
+* `Owners` will be able to read their pets' pets' diagnostics and treatment history by logging in to their account
 
 # Non-Functional Requirements:
 * The API should be secure and protect against common web attacks
