@@ -28,3 +28,11 @@ Veterinary Technician: A licensed or registered veterinary technician who provid
 Receptionist: A person responsible for scheduling appointments, answering phone calls, and greeting clients who needs to be able to access patient information to schedule appointments and provide basic information about the patient's history.
 
 Client: A person who is the owner of a pet and needs to be able to access information about their pet's health, view appointment schedules, and receive reminders about appointments and preventive care.
+
+# Diagramas
+
+![Screenshot 2023-02-13 at 4 05 28 PM](https://user-images.githubusercontent.com/96601442/218585559-538ae083-f1be-47c8-8d18-ee2df5b27833.png)
+
+
+## Entity Relationship Diagram
+
