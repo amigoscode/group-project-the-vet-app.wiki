@@ -69,7 +69,8 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 ### Entity Relationship Diagram
 
-![Screenshot 2023-02-22 at 11 37 32 PM](https://user-images.githubusercontent.com/96601442/220828864-1d334709-6711-4bc8-a08b-ad6e65fb7b10.png)
+![Screenshot 2023-02-27 at 6 53 48 AM](https://user-images.githubusercontent.com/96601442/221568956-9a407ae6-4431-49e4-84ac-7152ecf4cf02.png)
+
 
 
 
