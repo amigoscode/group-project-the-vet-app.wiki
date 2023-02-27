@@ -104,6 +104,44 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 ### Appointment
 
+#### GET
+
+* `api/v1/appointments: get all appointments
+* `api/v1/appointments/{id}: get appointment by id
+
+#### POST
+
+* `api/v1/appointments/pet/{petId}: add appointment to pet *********
+
+#### DELETE
+
+* `api/v1/appointments/{id}: delete appointment by id
+
+### Vaccine
+
+#### GET
+
+* `api/v1/vaccines: get all vaccines
+* `api/v1/vaccines/{id}: get vaccines by id
+
+#### POST
+
+Pending add vaccine to visit, if the vaccine has to be created first using a post method and then using a put method the many-to-many relationship is created
+
+the idea here is to create a new vaccine every time or just have a table with all the vaccines and link each to the new visit
+
+### Documents
+
+#### GET
+
+* `api/v1/documents: get all documents
+* `api/v1/documents/pet/{petId}/download/{documentKey}: get document of a pet by key
+* `api/v1/documents/visit/{visitId}/download/{documentKey}: get document of a visit by key
+
+#### POST
+
+* `api/v1/documents/pet/{petId}/documet/upload: add document to a pet
+* `api/v1/documents/visit/{visitId}/documet/upload: add document to a visit
 
 
 # Diagrams
