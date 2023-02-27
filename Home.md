@@ -67,7 +67,7 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 ### GET
 
-*`api/v1/dashboard`: dashboard metrics
+* `api/v1/dashboard`: dashboard metrics
 
 ## Owner
 
