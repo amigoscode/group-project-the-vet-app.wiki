@@ -73,20 +73,34 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 ### GET
 
-*`api/v1/owners`: get all owners
-*`api/v1/owners/{id}`: get an owner by id
+* `api/v1/owners`: get all owners
+* `api/v1/owners/{id}`: get an owner by id
 
 ### POST
 
-*`api/v1/owners`: add owner
+* `api/v1/owners`: add owner
 
 ### Delete
 
-*`api/v1/owners/{id}`: delete owner
+* `api/v1/owners/{id}`: delete owner
 
 ## Pet
 
 ### GET
+
+* `api/v1/pets`: get all pets
+* `api/v1/pets/{id}`: get pet by id
+* `api/v1/pets/allPetsOfAnOwner/{id}`: get all pets of an owner *********
+* `api/v1/pets/{id}/profilePicture/download`: get pet profile pic
+
+### POST
+
+* `api/v1/pets`: add pet
+* `api/v1/pets/{id}/profilePicture/upload`: upload profile picture of a pet
+
+### DELETE
+
+* `api/v1/pets/{id}`: delete pet by id
 
 # Diagrams
 
