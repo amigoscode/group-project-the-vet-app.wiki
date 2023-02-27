@@ -63,17 +63,30 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 # Api Endpoints
 
-### Dashboard
+## Dashboard
+
+### GET
 
 *`api/v1/dashboard`: dashboard metrics
 
 ## Owner
 
+### GET
 
 *`api/v1/owners`: get all owners
 *`api/v1/owners/{id}`: get an owner by id
 
+### POST
 
+*`api/v1/owners`: add owner
+
+### Delete
+
+*`api/v1/owners/{id}`: delete owner
+
+## Pet
+
+### GET
 
 # Diagrams
 
