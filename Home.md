@@ -102,6 +102,10 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 * `api/v1/pets/{id}`: delete pet by id
 
+### Appointment
+
+
+
 # Diagrams
 
 ### Architecture Diagram
@@ -110,7 +114,7 @@ User Management: Manage user accounts, including assigning roles and permissions
 
 ### Entity Relationship Diagram
 
-![Screenshot 2023-02-27 at 6 53 48 AM](https://user-images.githubusercontent.com/96601442/221568956-9a407ae6-4431-49e4-84ac-7152ecf4cf02.png)
+![Screenshot 2023-02-27 at 7 10 35 AM](https://user-images.githubusercontent.com/96601442/221572290-a006639f-4a73-4719-b564-77390f3187cd.png)
 
 
 
