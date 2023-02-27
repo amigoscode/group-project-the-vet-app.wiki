@@ -61,6 +61,20 @@ User Management: Manage user accounts, including assigning roles and permissions
 * The API should have a response time of less than 500ms
 * The API should support JSON requests and responses
 
+# Api Endpoints
+
+### Dashboard
+
+*`api/v1/dashboard`: dashboard metrics
+
+## Owner
+
+
+*`api/v1/owners`: get all owners
+*`api/v1/owners/{id}`: get an owner by id
+
+
+
 # Diagrams
 
 ### Architecture Diagram
